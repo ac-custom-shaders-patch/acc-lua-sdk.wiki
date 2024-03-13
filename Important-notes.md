@@ -8,6 +8,8 @@ Going to write down important notes here, could save a lot of time with debuggin
 
   Might seem like a neat idea to replace something like `ui.StyleVar.FramePadding` in your code with `18`, especially if you need to combine a few flags together, but please avoid doing it at all costs! Actual values might change in the future, as they were already in the past. If you are concern about performance, there is a solution. And as for combining a few flags together, although sometimes with powers of two you can just do something like `ui.ButtonFlags.Active + ui.ButtonFlags.DontClosePopups`, consider using `bit.bor()` instead ([more details about `bit` module](http://bitop.luajit.org/api.html)).
 
+  One exception of that rule is `ac.Wheel` enum, its 0…3 values will always mean corresponding wheels so you can always pass an index while in a loop or something like that.
+
 - Don’t add custom things to default namespaces.
 
   Currently there is a `script` table in the global namespace, mostly containing `update(dt)` function to be called each frame. You might want to add something like `script.myOwnFunction()`, but please avoid doing so: future CSP updates could add start calling more functions from that `script` table in certain cases, and it might lead to unpredicted results. For example, scripts for car physics now call `script.reset()` when car is being teleported back to pits or the session is restarted, expecting a script to reset its temporary state.
@@ -24,7 +26,7 @@ Going to write down important notes here, could save a lot of time with debuggin
 
 - Use `stringify` to encode and decode data.
 
-  Or even `stringify.binary` if you don’t need data to be readable. Those functions can automatically deal with vectors, matrices and 1D LUTs too, and should run pretty fast, especially binary version. And there is also a built-in `JSON` module, which should be pretty fast, although it has a caveat that it can parse anything and never through an error. Sometimes you might not want that.
+  Or even `stringify.binary` if you don’t need data to be readable. Those functions can automatically deal with vectors, matrices and 1D LUTs too, and should run pretty fast, especially binary version. And there is also a built-in `JSON` module, which should be pretty fast, although it has a caveat that it can parse anything and never raise an error. Sometimes you might not want that.
 
 - Use timers for slow updates.
 
