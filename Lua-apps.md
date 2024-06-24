@@ -18,6 +18,7 @@ ID = main
 NAME = Hello World
 ICON = icon.png
 FUNCTION_MAIN = windowMain
+FUNCTION_SETTINGS = windowSettings
 SIZE = 400, 200
 ```
 
