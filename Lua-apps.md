@@ -54,7 +54,7 @@ FLAGS = …               ; window flags separated by comma:
   ; • HIDDEN_OFFLINE: makes the window hidden when in a singleplayer (offline) session (useful if the app use is not intended for offline)
   ; • HIDDEN_ONLINE: makes the window hidden when connected to an online server (useful if the app uses functions not available online)
   ; • HIDDEN_RENDER_CUSTOM: hide in custom screen setup
-  ; • HIDDEN_RENDER_SINGLE: hide in single screnn mode
+  ; • HIDDEN_RENDER_SINGLE: hide in single screen mode
   ; • HIDDEN_RENDER_TRIPLE: hide in triple screen
   ; • HIDDEN_RENDER_VR: hide in VR
   ; • MAIN: makes window act like main window (if not set, first window gets that role)
