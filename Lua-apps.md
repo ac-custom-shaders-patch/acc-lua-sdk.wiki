@@ -46,16 +46,26 @@ MIN_SIZE = 40, 20       ; minimum window size
 MAX_SIZE = ∞, ∞         ; maximum window size
 PADDING = X, Y          ; if set, overwrites default window padding
 FLAGS = …               ; window flags separated by comma:
-                        ;   NO_BACKGROUND: makes background transparent
-                        ;   NO_TITLE_BAR: hides title bar
-                        ;   NO_COLLAPSE: hides collapse button
-                        ;   NO_SCROLLBAR: hides scrollbar 
-                        ;   NO_SCROLL_WITH_MOUSE: stops mouse wheel from scrolling
-                        ;   FIXED_SIZE: prevents window from being resized
-                        ;   SETTINGS: adds settings button next to collapse and close buttons in title bar, opening settings window
-                        ;   AUTO_RESIZE: automatically resizes window to fit its content
-                        ;   FADING: makes window fade when inactive, similar to chat app
-                        ;   MAIN: makes window act like main window (if not set, first window gets that role)
+  ; • AUTO_RESIZE: automatically resizes window to fit its content
+  ; • DARK_HEADER: black font and symbols in titlebar
+  ; • FADING: makes window fade when inactive, similar to chat app
+  ; • FIXED_SIZE: prevents window from being resized
+  ; • FLOATING_TITLE_BAR: idk what this does, its hidden when i tried
+  ; • HIDDEN_OFFLINE: makes the window hidden when in a singleplayer (offline) session (useful if the app use is not intended for offline)
+  ; • HIDDEN_ONLINE: makes the window hidden when connected to an online server (useful if the app uses functions not available online)
+  ; • HIDDEN_RENDER_CUSTOM: hide in custom screen setup
+  ; • HIDDEN_RENDER_SINGLE: hide in single screnn mode
+  ; • HIDDEN_RENDER_TRIPLE: hide in triple screen
+  ; • HIDDEN_RENDER_VR: hide in VR
+  ; • MAIN: makes window act like main window (if not set, first window gets that role)
+  ; • NO_BACKGROUND: makes background transparent
+  ; • NO_COLLAPSE: hides collapse button
+  ; • NO_SCROLL_WITH_MOUSE: stops mouse wheel from scrolling
+  ; • NO_SCROLLBAR: hides scrollbar 
+  ; • NO_TITLE_BAR: hides title bar
+  ; • SETTINGS: adds settings button next to collapse and close buttons in title bar, opening settings window
+  ; • SETUP: show in setup screen 
+  ; • SETUP_HIDDEN: show on setup menu but not in app list
 FUNCTION_MAIN = fn      ; function to be called each frame to draw window content
 FUNCTION_SETTINGS = fn  ; function to be called to draw content of corresponding settings window (only with “SETTINGS” flag)
 FUNCTION_ON_SHOW = fn   ; function to be called once when window opens
