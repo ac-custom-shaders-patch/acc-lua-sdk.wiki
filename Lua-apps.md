@@ -10,6 +10,8 @@ NAME = Hello World App
 AUTHOR = …
 VERSION = 1.0
 DESCRIPTION = My first Lua app for Assetto Corsa
+REQUIRED_VERSION = 0
+URL = your favorite url
 
 [WINDOW_...]
 ID = main
@@ -24,6 +26,18 @@ After that, create “MyFirstApp.lua” in the same folder and add:
 ```lua
 function script.windowMain(dt)
   ui.text('Hello world!')
+end
+
+function script.windowSettings(dt)
+  -- draw settings ui
+end
+
+function script.Draw3D(dt)
+  -- draw something with the render. functions
+end
+
+function script.update(dt)
+  -- called each frame!!
 end
 ```
 
