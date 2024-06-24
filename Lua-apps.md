@@ -20,6 +20,7 @@ ICON = icon.png
 FUNCTION_MAIN = windowMain
 FUNCTION_SETTINGS = windowSettings
 SIZE = 400, 200
+FLAGS = SETTINGS
 ```
 
 After that, create “MyFirstApp.lua” in the same folder and add:
