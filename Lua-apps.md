@@ -30,14 +30,17 @@ function script.windowMain(dt)
   ui.text('Hello world!')
 end
 
+-- optional
 function script.windowSettings(dt)
   -- draw settings ui
 end
 
+-- optional 
 function script.Draw3D(dt)
   -- draw something with the render. functions
 end
 
+-- optional 
 function script.update(dt)
   -- called each frame!!
 end
@@ -66,7 +69,7 @@ FLAGS = …               ; window flags separated by comma:
   ; • DARK_HEADER: black font and symbols in titlebar
   ; • FADING: makes window fade when inactive, similar to chat app
   ; • FIXED_SIZE: prevents window from being resized
-  ; • FLOATING_TITLE_BAR: idk what this does, its hidden when i tried
+  ; • FLOATING_TITLE_BAR: text and symbols floating/stacked
   ; • HIDDEN_OFFLINE: makes the window hidden when in a singleplayer (offline) session (useful if the app use is not intended for offline)
   ; • HIDDEN_ONLINE: makes the window hidden when connected to an online server (useful if the app uses functions not available online)
   ; • HIDDEN_RENDER_CUSTOM: hide in custom screen setup
