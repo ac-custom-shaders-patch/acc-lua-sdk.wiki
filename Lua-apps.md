@@ -18,9 +18,13 @@ ID = main
 NAME = Hello World
 ICON = icon.png
 FUNCTION_MAIN = windowMain
-FUNCTION_SETTINGS = windowSettings
+FUNCTION_SETTINGS = windowSettings ; optional
 SIZE = 400, 200
 FLAGS = SETTINGS
+
+; optional
+[RENDER_CALLBACKS]
+TRANSPARENT = Draw3D
 ```
 
 After that, create “MyFirstApp.lua” in the same folder and add:
@@ -40,7 +44,7 @@ function script.Draw3D(dt)
   -- draw something with the render. functions
 end
 
--- optional 
+-- optional, standard available function 
 function script.update(dt)
   -- called each frame!!
 end
